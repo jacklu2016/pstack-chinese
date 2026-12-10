@@ -39,7 +39,7 @@ disable-model-invocation: true
 2. 运行 [`/setup-pstack`](../setup-pstack/SKILL.zh.md)。它会问推理预算，给每个角色映射一个模型，并写一条规则。这条规则对新对话生效。然后它会各提供一次，为项目生成验证技能和形式化验证技能，除非项目已经有了。
 3. 用 `/poteto-mode`、一个目标，和一个能通过也能失败的检查，开始一个真实任务。
 
-在用户调用技能之前，安装什么都不改变。只有 `/setup-pstack` 会从用户的话里加载。细节见 [README](../../README.zh.md) 和[指南第 1 页](../../docs/guide/01-setup.zh.md)。按 [`references/prompting.md`](references/prompting.zh.md)，主动提出帮他们措辞第一条提示词。
+在用户调用技能之前，安装什么都不改变。只有 `/setup-pstack` 会从用户的话里加载。细节见 [README](../../README.md) 和[指南第 1 页](../../docs/guide/01-setup.zh.md)。按 [`references/prompting.md`](references/prompting.zh.md)，主动提出帮他们措辞第一条提示词。
 
 如果担心成本，就说明 token 花在哪、以及怎么少花。pstack 在子智能体和评审小组上多花 token。重跑 `/setup-pstack`，挑更小的预算或更便宜的模型。设成 `auto` 或 `inherit-parent` 的角色跑在对话的模型上，当对话跑在 Auto 或更便宜的模型上时这能省 token。小组名单越短，跑的子智能体越少，每个条目一个。把 `/poteto-mode` 留给需要严谨的工作。
 

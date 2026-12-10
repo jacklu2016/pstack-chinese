@@ -1,6 +1,6 @@
 # Syncing this mirror
 
-This repo mirrors [`cursor/plugins/pstack`](https://github.com/cursor/plugins/tree/main/pstack) and adds its own edits: the top of `README.md` and harness-neutral rewrites in some skills.
+This repo mirrors [`cursor/plugins/pstack`](https://github.com/cursor/plugins/tree/main/pstack) and adds its own edits: the top of `README.en.md` and harness-neutral rewrites in some skills.
 
 Two branches keep those edits safe:
 
@@ -31,7 +31,7 @@ Never copy Cursor's files onto `main` directly. That erases the edits.
 
    A conflict means Cursor changed a line this mirror also changed. Keep Cursor's new meaning and reapply the harness-neutral wording.
 
-   Also keep the community fixes listed under "What this mirror changes" in `README.md`, unless Cursor has shipped the same fix. Then take Cursor's version and drop the fix from that list.
+   Also keep the community fixes listed under "What this mirror changes" in `README.en.md`, unless Cursor has shipped the same fix. Then take Cursor's version and drop the fix from that list.
 
    Carry only bug fixes. A PR that changes what a skill tells the agent, like a new style rule, belongs upstream at cursor/plugins. Decline it here.
 

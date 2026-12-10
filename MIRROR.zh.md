@@ -1,6 +1,6 @@
 # 同步本镜像
 
-本仓库镜像 [`cursor/plugins/pstack`](https://github.com/cursor/plugins/tree/main/pstack)，并加上它自己的编辑：`README.md` 的顶部，以及部分技能中与宿主环境无关的改写。
+本仓库镜像 [`cursor/plugins/pstack`](https://github.com/cursor/plugins/tree/main/pstack)，并加上它自己的编辑：`README.en.md` 的顶部，以及部分技能中与宿主环境无关的改写。
 
 两个分支保护这些编辑：
 
@@ -31,7 +31,7 @@
 
    冲突意味着 Cursor 改了本镜像也改过的一行。保留 Cursor 的新含义，并重新套用与宿主环境无关的措辞。
 
-   同时保留 `README.md` 中“本镜像改了什么”下列出的社区修复，除非 Cursor 已经发布了同样的修复。那种情况下采用 Cursor 的版本，并把该修复从那个列表里去掉。
+   同时保留 `README.en.md` 中“本镜像改了什么”下列出的社区修复，除非 Cursor 已经发布了同样的修复。那种情况下采用 Cursor 的版本，并把该修复从那个列表里去掉。
 
    只带 bug 修复。改变技能对智能体所说内容的 PR（比如一条新的风格规则）属于上游 cursor/plugins。在这里拒绝它。
 
